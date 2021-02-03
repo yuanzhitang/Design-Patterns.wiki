@@ -1,7 +1,6 @@
 
+## Singleton Pattern
 
-# Singleton Pattern
 
-
-# Simple Factory Pattern
+## Simple Factory Pattern
 
